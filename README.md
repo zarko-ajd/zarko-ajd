@@ -1,10 +1,10 @@
 # Hi, I'm Žarko 👋
 
-Web/API developer in Belgrade, moving into **AI automation**: I connect forms, inboxes, CRMs, calendars and LLMs so that busy people stop doing repetitive admin by hand.
+Web/API developer in Belgrade with 16 years of experience, working with **AI automation**: I connect forms, inboxes, CRMs, calendars and LLMs so that busy people can focus on what they do best, and stop doing repetitive admin by hand.
 
-- 🛠️ PHP, Python, SQL, Docker, REST APIs, webhooks, n8n, Make, Claude/OpenAI APIs
+- 🛠️ PHP, Python, SQL, Docker, REST APIs, webhooks, n8n, Claude/OpenAI APIs
 - 📦 Day job: building and maintaining web apps and API integrations
-- 🏛️ Many of my projects come from Belgrade's independent cultural scene, where real venues have real admin problems
+- 🏛️ Some of my projects come from Belgrade's independent cultural scene, where real venues have real admin problems, and others from passions like basketball and light design
 
 ## What's here
 
